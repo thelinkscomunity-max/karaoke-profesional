@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>THE LINKS • VIP KTV</title>
+  <script>
+    // GitHub Pages SPA redirect trick by rafgraph.dev
+    // Saves current path to sessionStorage then redirects to root index.html
+    var l = window.location;
+    sessionStorage.setItem('ghpages_redirect', JSON.stringify({
+      path: l.pathname,
+      query: l.search,
+      hash: l.hash
+    }));
+    // Redirect to root of the repo (works for both user-site and project-site)
+    var repoRoot = l.pathname.split('/').slice(0, 2).join('/');
+    l.replace(l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') + repoRoot + '/');
+  </script>
+</head>
+<body></body>
+</html>
